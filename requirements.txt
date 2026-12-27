@@ -1,0 +1,11 @@
+rdflib>=7.0
+pandas>=2.0
+numpy>=1.26
+ipykernel>=6.0
+nbclient>=0.10
+rdkit>=2024.3
+torch>=2.2
+scikit-learn>=1.4
+transformers>=4.40
+sentencepiece>=0.2
+matplotlib>=3.8

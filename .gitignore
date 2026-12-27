@@ -1,0 +1,25 @@
+# Hanya berkas berikut yang diunggah, sisanya diabaikan
+/*
+!/.gitignore
+!/requirements.txt
+!/notebook/
+/notebook/*
+!/notebook/statistik-deskriptif.ipynb
+!/notebook/one-hot-encoding.ipynb
+!/notebook/multilayer-perceptron.ipynb
+!/figure/
+/figure/*
+!/figure/early-fusion.jpeg
+!/figure/intermediate-fusion.jpeg
+!/data/
+/data/*
+!/data/ref/
+/data/ref/*
+!/data/ref/dlkcat/
+/data/ref/dlkcat/*
+!/data/ref/dlkcat/Kcat_combination_0918_wildtype_mutant.json
+!/data/ref/dlkcat/raw.tsv
+
+__pycache__/
+.DS_Store
+.venv/
